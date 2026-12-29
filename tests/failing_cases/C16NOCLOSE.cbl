@@ -1,0 +1,19 @@
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. C16NOCLOSE.
+       ENVIRONMENT DIVISION.
+       INPUT-OUTPUT SECTION.
+       FILE-CONTROL.
+           SELECT F ASSIGN TO 'c16.dat' ORGANIZATION SEQUENTIAL
+               FILE STATUS IS S.
+       DATA DIVISION.
+       FILE SECTION.
+       FD F.
+       01 FR PIC X(3).
+       WORKING-STORAGE SECTION.
+       01 S PIC XX.
+       PROCEDURE DIVISION.
+       MAIN-P.
+           OPEN OUTPUT F.
+           MOVE 'ONE' TO FR.
+           WRITE FR.
+           STOP RUN.

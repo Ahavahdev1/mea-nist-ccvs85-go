@@ -1,0 +1,13 @@
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. C06GROUPMOVE.
+       DATA DIVISION.
+       WORKING-STORAGE SECTION.
+       01 REC PIC X(8) VALUE 'ABC00042'.
+       01 G.
+          05 G-NAME PIC X(3).
+          05 G-NUM  PIC 9(5).
+       PROCEDURE DIVISION.
+       MAIN-P.
+           MOVE REC TO G.
+           DISPLAY G-NAME '/' G-NUM.
+           STOP RUN.
