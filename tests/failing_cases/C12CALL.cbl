@@ -1,0 +1,9 @@
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. C12CALL.
+       DATA DIVISION.
+       PROCEDURE DIVISION.
+       MAIN-P.
+           DISPLAY 'BEFORE'.
+           CALL 'NOSUCHPG'.
+           DISPLAY 'AFTER'.
+           STOP RUN.

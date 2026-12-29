@@ -1,0 +1,11 @@
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. C07SETTRUE.
+       DATA DIVISION.
+       WORKING-STORAGE SECTION.
+       01 F PIC X VALUE 'N'.
+          88 DONE-FLAG VALUE 'Y'.
+       PROCEDURE DIVISION.
+       MAIN-P.
+           SET DONE-FLAG TO TRUE.
+           DISPLAY F.
+           STOP RUN.

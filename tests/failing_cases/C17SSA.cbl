@@ -1,0 +1,16 @@
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. C17SSA.
+       DATA DIVISION.
+       WORKING-STORAGE SECTION.
+       01 SSA.
+          05 SEG  PIC X(8) VALUE 'PAUTSUM0'.
+          05 FILLER PIC X VALUE '('.
+          05 FLD  PIC X(8) VALUE 'ACCNTID '.
+          05 OP   PIC X(2) VALUE 'EQ'.
+          05 K    PIC S9(11) COMP-3 VALUE 5.
+          05 FILLER PIC X VALUE ')'.
+       PROCEDURE DIVISION.
+       MAIN-P.
+           DISPLAY LENGTH OF SSA.
+           DISPLAY FUNCTION HEX-OF(SSA).
+           STOP RUN.
